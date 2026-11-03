@@ -1,0 +1,126 @@
+{
+  "global_metrics": {
+    "iou": 0.4505205713705229,
+    "dice": 0.6211846701971955,
+    "precision": 0.6947105130478638,
+    "recall": 0.5617327501049468,
+    "f1": 0.6211846207567309,
+    "accuracy": 0.9259117974173777,
+    "tp": 35829.0,
+    "fp": 15745.0,
+    "fn": 27954.0,
+    "tn": 510296.0
+  },
+  "per_image_results": [
+    {
+      "iou": 0.5259077400112947,
+      "dice": 0.6893047675443364,
+      "precision": 0.5499999999925675,
+      "recall": 0.9231118167175525,
+      "f1": 0.6893047207460758,
+      "accuracy": 0.944015502928247,
+      "filename": "animals01_Guiguinto_railway_station_Calves.webp",
+      "category": "Animals"
+    },
+    {
+      "iou": 0.7855731623693174,
+      "dice": 0.8799114804424173,
+      "precision": 0.9675224710683442,
+      "recall": 0.8068497121762254,
+      "f1": 0.8799114308504153,
+      "accuracy": 0.9188537597642229,
+      "filename": "animals06_sheep_roads_lambs.webp",
+      "category": "Animals"
+    },
+    {
+      "iou": 0.30401832921565003,
+      "dice": 0.4662792269162552,
+      "precision": 0.4171704957577468,
+      "recall": 0.528492647042632,
+      "f1": 0.4662791776028421,
+      "accuracy": 0.9397430419907535,
+      "filename": "cones06_VnA_traffic_cones.webp",
+      "category": "Cones"
+    },
+    {
+      "iou": 0.5459896982941872,
+      "dice": 0.7063303188845577,
+      "precision": 0.700440528612321,
+      "recall": 0.7123199999772057,
+      "f1": 0.7063302688768902,
+      "accuracy": 0.9717559814438297,
+      "filename": "obstacles04_cardboard_czech_hedgehog.webp",
+      "category": "Obstacles"
+    },
+    {
+      "iou": 0.6053097345073224,
+      "dice": 0.7541345093669353,
+      "precision": 0.6302211302146783,
+      "recall": 0.9387008234074611,
+      "f1": 0.7541344612952685,
+      "accuracy": 0.9387512207016926,
+      "filename": "animals14_Dekemhare_Road.webp",
+      "category": "Animals"
+    },
+    {
+      "iou": 0.02027516292492698,
+      "dice": 0.03974449964419814,
+      "precision": 0.9767441849107626,
+      "recall": 0.02028495532431092,
+      "f1": 0.03974449565696561,
+      "accuracy": 0.9380645751938811,
+      "filename": "obstacles12_rocks4.webp",
+      "category": "Obstacles"
+    },
+    {
+      "iou": 0.13731036255753895,
+      "dice": 0.24146506895226172,
+      "precision": 0.15270231626672284,
+      "recall": 0.576673866028437,
+      "f1": 0.24146503584110998,
+      "accuracy": 0.9488067626938648,
+      "filename": "cones03_Bang_Na_Trat_Highway.webp",
+      "category": "Cones"
+    },
+    {
+      "iou": 0.037913815424216055,
+      "dice": 0.07305773342793384,
+      "precision": 0.9304084718713452,
+      "recall": 0.03802163833052227,
+      "f1": 0.07305772588356615,
+      "accuracy": 0.7618713378894625,
+      "filename": "obstacles07_czech_hedgehog.webp",
+      "category": "Obstacles"
+    },
+    {
+      "iou": 0.33262260126749743,
+      "dice": 0.499199999986688,
+      "precision": 0.34513274335010574,
+      "recall": 0.9017341039593705,
+      "f1": 0.4991999599370272,
+      "accuracy": 0.9713439941391429,
+      "filename": "animals13_jeune_bovin_sur_la_route.webp",
+      "category": "Animals"
+    }
+  ],
+  "category_metrics": {
+    "Animals": {
+      "iou": 0.562353309538858,
+      "dice": 0.7056376893350943,
+      "precision": 0.623219086156424,
+      "recall": 0.8925991140651524
+    },
+    "Cones": {
+      "iou": 0.2206643458865945,
+      "dice": 0.3538721479342585,
+      "precision": 0.2849364060122348,
+      "recall": 0.5525832565355344
+    },
+    "Obstacles": {
+      "iou": 0.20139289221444337,
+      "dice": 0.27304418398556324,
+      "precision": 0.8691977284648097,
+      "recall": 0.2568755312106797
+    }
+  }
+}
