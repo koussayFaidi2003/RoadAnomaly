@@ -1,0 +1,4 @@
+# Model checkpoints
+output/checkpoints/
+*.pth
+*.pt
