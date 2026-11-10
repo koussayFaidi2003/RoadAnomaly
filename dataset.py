@@ -1,10 +1,3 @@
-"""
-Custom Dataset PyTorch pour le dataset RoadAnomaly.
-
-Chaque sample contient :
-- image : image RGB redimensionnée et normalisée
-- mask  : masque binaire (0 = fond, 1 = anomalie)
-"""
 import os
 import json
 import numpy as np
@@ -24,18 +17,11 @@ import config
 
 
 def load_frame_list():
-    """Charge la liste des noms de fichiers depuis frame_list.json."""
     with open(config.FRAME_LIST_JSON, "r") as f:
         return json.load(f)
 
 
 def get_splits():
-    """
-    Divise les données en train/val/test de manière reproductible.
-    
-    Returns:
-        train_files, val_files, test_files : listes de noms de fichiers .webp
-    """
     frame_list = load_frame_list()
 
     # Premier split : train+val vs test
@@ -62,10 +48,6 @@ def get_splits():
 
 
 def get_train_augmentation():
-    """
-    Retourne les transformations d'augmentation pour l'entraînement.
-    Appliquées conjointement sur l'image ET le masque.
-    """
     if not HAS_ALBUMENTATIONS:
         return None
 
@@ -113,9 +95,6 @@ def get_train_augmentation():
 
 
 def get_val_augmentation():
-    """
-    Transformations pour la validation/test : seulement resize + normalisation.
-    """
     if not HAS_ALBUMENTATIONS:
         return None
 
@@ -130,13 +109,6 @@ def get_val_augmentation():
 
 
 class RoadAnomalyDataset(Dataset):
-    """
-    Dataset PyTorch pour RoadAnomaly.
-    
-    Args:
-        file_list: Liste des noms de fichiers .webp
-        transform: Transformations albumentations à appliquer
-    """
 
     def __init__(self, file_list, transform=None):
         self.file_list = file_list
@@ -147,10 +119,6 @@ class RoadAnomalyDataset(Dataset):
         return len(self.file_list)
 
     def _get_mask_path(self, img_filename):
-        """
-        Construit le chemin vers le masque sémantique.
-        Ex: animals01_xxx.webp -> animals01_xxx.labels/labels_semantic.png
-        """
         base_name = os.path.splitext(img_filename)[0]
         return os.path.join(
             self.frames_dir,
@@ -201,12 +169,7 @@ class RoadAnomalyDataset(Dataset):
 
 
 def get_dataloaders():
-    """
-    Crée et retourne les DataLoaders train, val et test.
     
-    Returns:
-        train_loader, val_loader, test_loader
-    """
     train_files, val_files, test_files = get_splits()
 
     train_transform = get_train_augmentation() if config.USE_AUGMENTATION else get_val_augmentation()

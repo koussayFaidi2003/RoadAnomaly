@@ -1,9 +1,5 @@
-"""
-Script d'entraînement pour le modèle de segmentation d'anomalies routières.
 
-Usage:
-    python train.py
-"""
+
 import os
 import time
 import json
@@ -17,12 +13,7 @@ from utils import MetricsTracker, EarlyStopping, plot_training_history, visualiz
 
 
 def train_one_epoch(model, loader, loss_fn, optimizer, device):
-    """
-    Entraîne le modèle sur un epoch.
     
-    Returns:
-        metrics: dict de métriques moyennes sur l'epoch
-    """
     model.train()
     tracker = MetricsTracker()
 
@@ -75,9 +66,7 @@ def validate(model, loader, loss_fn, device):
 
 
 def train():
-    """
-    Boucle d'entraînement principale.
-    """
+    
     print("=" * 60)
     print("  ENTRAINEMENT - RoadAnomaly Segmentation")
     print("=" * 60)

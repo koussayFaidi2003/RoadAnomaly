@@ -1,7 +1,4 @@
-"""
-Configuration centralisée pour le projet RoadAnomaly.
-Tous les hyperparamètres et chemins sont définis ici.
-"""
+
 import os
 
 # ============================================================

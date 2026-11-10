@@ -1,4 +1,14 @@
-# Model checkpoints
+# Model checkpoints & large weights
 output/checkpoints/
+output/experiments/**/checkpoints/
 *.pth
 *.pt
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+.ipynb_checkpoints/

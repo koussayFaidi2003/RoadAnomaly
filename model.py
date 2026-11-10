@@ -12,12 +12,7 @@ import config
 
 
 def build_model():
-    """
-    Construit le modèle de segmentation selon la configuration.
     
-    Returns:
-        model : nn.Module prêt à l'emploi
-    """
     arch_map = {
         "Unet": smp.Unet,
         "UnetPlusPlus": smp.UnetPlusPlus,
@@ -58,20 +53,11 @@ def build_model():
 # ============================================================
 
 class DiceLoss(nn.Module):
-    """
-    Dice Loss pour la segmentation binaire.
-    Gère bien le déséquilibre de classes.
-    """
     def __init__(self, smooth=1.0):
         super().__init__()
         self.smooth = smooth
 
     def forward(self, logits, targets):
-        """
-        Args:
-            logits: (B, 1, H, W) - sorties brutes du modèle
-            targets: (B, 1, H, W) - masques ground truth [0, 1]
-        """
         probs = torch.sigmoid(logits)
         probs = probs.view(-1)
         targets = targets.view(-1)
