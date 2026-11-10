@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Unet_resnet34_scratch",
+    "arch": "Unet",
+    "encoder": "resnet34",
+    "weights": "none",
+    "seed": 42,
+    "params": 24436369,
+    "train_minutes": 6.62,
+    "epochs_run": 16,
+    "best_val_dice": 0.4414679513042675,
+    "test": {
+      "iou": 0.16447318725622484,
+      "dice": 0.2824851427343943,
+      "precision": 0.20695907758208468,
+      "recall": 0.4448111132056622,
+      "f1": 0.28248509939304145
+    }
+  },
+  {
+    "name": "Unet_resnet34_imagenet",
+    "arch": "Unet",
+    "encoder": "resnet34",
+    "weights": "imagenet",
+    "seed": 42,
+    "params": 24436369,
+    "train_minutes": 12.07,
+    "epochs_run": 29,
+    "best_val_dice": 0.800619543789777,
+    "test": {
+      "iou": 0.3847033517570388,
+      "dice": 0.5556473179167103,
+      "precision": 0.7421472843766621,
+      "recall": 0.4440568231811489,
+      "f1": 0.5556472710736966
+    }
+  },
+  {
+    "name": "UnetPlusPlus_resnet34_imagenet",
+    "arch": "UnetPlusPlus",
+    "encoder": "resnet34",
+    "weights": "imagenet",
+    "seed": 42,
+    "params": 26078609,
+    "train_minutes": 21.91,
+    "epochs_run": 30,
+    "best_val_dice": 0.8747600292904044,
+    "test": {
+      "iou": 0.5513073541213963,
+      "dice": 0.710764830266194,
+      "precision": 0.8046566144172186,
+      "recall": 0.6364950656850894,
+      "f1": 0.7107647809463494
+    }
+  },
+  {
+    "name": "DeepLabV3Plus_resnet34_imagenet",
+    "arch": "DeepLabV3Plus",
+    "encoder": "resnet34",
+    "weights": "imagenet",
+    "seed": 42,
+    "params": 22437457,
+    "train_minutes": 10.91,
+    "epochs_run": 30,
+    "best_val_dice": 0.8223407943899311,
+    "test": {
+      "iou": 0.45085380545747883,
+      "dice": 0.621501358388507,
+      "precision": 0.7300930932825878,
+      "recall": 0.5410302344576324,
+      "f1": 0.6215013094940822
+    }
+  },
+  {
+    "name": "Unet_resnet50_imagenet",
+    "arch": "Unet",
+    "encoder": "resnet50",
+    "weights": "imagenet",
+    "seed": 42,
+    "params": 32521105,
+    "train_minutes": 15.79,
+    "epochs_run": 30,
+    "best_val_dice": 0.8421102107570718,
+    "test": {
+      "iou": 0.4603472548092938,
+      "dice": 0.6304627249351187,
+      "precision": 0.8288018433158505,
+      "recall": 0.5087214784076486,
+      "f1": 0.6304626777979303
+    }
+  }
+]
